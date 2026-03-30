@@ -1,0 +1,65 @@
+{
+  "generatedAt": "2026-03-30T12:37:00.830827Z",
+  "users": {
+    "validCount": 3,
+    "invalidCount": 0
+  },
+  "accounts": {
+    "validCount": 3,
+    "invalidCount": 0
+  },
+  "transactions": {
+    "validCount": 8,
+    "invalidCount": 1
+  },
+  "unusualTransactions": [
+    {
+      "transactionId": "t6",
+      "userId": "u1",
+      "accountId": "a1",
+      "amount": 1000.0,
+      "zScore": 2.2343374977017,
+      "reasons": [
+        "z_score_threshold_exceeded"
+      ]
+    }
+  ],
+  "totalsByUser": [
+    {
+      "userId": "u1",
+      "totalAmount": 1600.0
+    },
+    {
+      "userId": "u2",
+      "totalAmount": 170.0
+    }
+  ],
+  "highRiskUsers": [
+    {
+      "entityType": "user",
+      "id": "u1",
+      "score": 8.40875477931522,
+      "anomalyCount": 1,
+      "totalAnomalyAmount": 1000.0
+    }
+  ],
+  "highRiskAccounts": [
+    {
+      "entityType": "account",
+      "id": "a1",
+      "score": 8.40875477931522,
+      "anomalyCount": 1,
+      "totalAnomalyAmount": 1000.0
+    }
+  ],
+  "errors": [
+    {
+      "code": "MISSING_REFERENCE",
+      "entityType": "transaction",
+      "entityId": "bad_missing_account",
+      "field": "accountId",
+      "message": "Transaction references non-existent account",
+      "source": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-03-30T12:36:42.938587Z",
+  "users": {
+    "validCount": 3,
+    "invalidCount": 0
+  },
+  "accounts": {
+    "validCount": 3,
+    "invalidCount": 0
+  },
+  "transactions": {
+    "validCount": 8,
+    "invalidCount": 1
+  },
+  "unusualTransactions": [],
+  "totalsByUser": [
+    {
+      "userId": "u1",
+      "totalAmount": 1600.0
+    },
+    {
+      "userId": "u2",
+      "totalAmount": 170.0
+    }
+  ],
+  "highRiskUsers": [],
+  "highRiskAccounts": [],
+  "errors": [
+    {
+      "code": "MISSING_REFERENCE",
+      "entityType": "transaction",
+      "entityId": "bad_missing_account",
+      "field": "accountId",
+      "message": "Transaction references non-existent account",
+      "source": null
+    }
+  ]
+}
